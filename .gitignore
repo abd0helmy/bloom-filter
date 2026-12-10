@@ -1,0 +1,26 @@
+# Local secrets & environment files
+appsettings.Development.json
+appsettings.*.local.json
+.env
+.env.*
+
+# .NET build artifacts
+bin/
+obj/
+out/
+publish/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.dbmdl
+*.jfm
+
+# IDEs & editors
+.idea/
+.vs/
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
